@@ -1,0 +1,25 @@
+{
+  "name": "food-bite",
+  "private": true,
+  "workspaces": [
+    "client"
+  ],
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "nodemon server/index.js",
+    "dev": "concurrently \"npm:dev:server\" \"npm --workspace client start\"",
+    "build": "npm --workspace client run build"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.21.2",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.19.2",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1",
+    "nodemon": "^3.1.7"
+  }
+}
